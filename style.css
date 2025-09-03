@@ -1,0 +1,46 @@
+body {
+    text-align: center;
+    background-color: rgb(43, 43, 43);
+  }
+  
+.heading{
+  color: rgb(145, 142, 142);
+}
+
+input {
+  width: 200px;
+}
+
+button {
+  padding: 3px 10px;
+  color: rgb(214, 208, 208);
+  background-color: rgb(28, 27, 55);
+} 
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #f1f1f1;
+  padding: 10px;
+  margin: 50px 0;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
